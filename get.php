@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recebendo Valores por GET</title>
+    <title>Nome e idade através do GET</title>
 </head>
 <body>
     <h2> Altere a aplicação do exercício 1, para que o nome e a idade possam ser informados através de dados de um formulário html: </h2>
@@ -14,7 +14,7 @@
         Idade: <input type="number" name="idade" required>
         <br><br>
         <input type="submit" value="Enviar">
-    </form>
+    </form>    
     <?php
       if (isset($_GET["nome"]) && isset($_GET["idade"])) {
           $nome = $_GET["nome"];
